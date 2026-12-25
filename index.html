@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UDC — Unemployed Digital Companion</title>
+<link rel="icon" href="./mark.svg">
+<style>#mic,#actions,#brain,label:has(#language),label:has(#half),label:has(#silence){display:none!important}section p{font-size:clamp(11px,1.05vw,16px)}aside a{color:#e2cbff}</style>  <script type="module" crossorigin src="./assets/index-BVA1GlaM.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DAVNFsi5.css">
+</head>
+<body>
+<div id="stars"></div><div class="orbit"></div>
+<canvas aria-label="Interactive 3D avatar of Meera"></canvas>
+<div class="fade"></div>
+<header>
+  <img src="/mark.svg" alt=""><strong>UDC <b>· 2.0</b></strong>
+  <button id="pause" aria-label="Pause motion"><i data-lucide="pause"></i></button>
+  <button id="settings" aria-label="Settings"><i data-lucide="settings-2"></i></button>
+  <button id="fullscreen" aria-label="Fullscreen"><i data-lucide="maximize"></i></button>
+</header>
+<aside hidden>
+  <h2>UDC · Browser preview</h2><small>Basic chat and device voices only. Full AI and hands-free mode are available in the desktop edition. <a href="./v1/">View v1.0</a></small>
+  <label>Follow pointer<input type="checkbox" id="follow" checked></label>
+  <label>View<select id="view"><option>Portrait</option><option selected>Upper body</option><option>Full body</option></select></label>
+  <label>Rotate<input id="rotation" type="range" min="-180" max="180" value="0"></label>
+  <label>Render quality<select id="quality"><option>Low</option><option selected>Balanced</option><option>High</option></select></label>
+  <label>Shadows<input type="checkbox" id="shadows"></label>
+  <small id="perf"></small>
+  <label>Speech<select id="language"><option value="mi">Hinglish</option><option value="hi">Hindi</option><option value="en">English</option></select></label>
+  <label>Silence <output id="delay">900 ms</output><input id="silence" type="range" min="500" max="1800" step="100" value="900"></label>
+  <label>Half duplex<input type="checkbox" id="half"></label>
+  <label>Remember personal details<input type="checkbox" id="remember"></label>
+  <small id="memory"></small>
+  <button id="forget">Clear memory</button>
+  <small id="brain">Checking local AI…</small>
+</aside>
+<section>
+  <div id="status" role="status">Loading</div>
+  <h1>Meera<svg viewBox="0 0 44 44" fill="currentColor"><path d="M17 7Q18 23 33 24Q18 25 17 41Q16 25 1 24Q16 23 17 7M34 0Q35 9 43 10Q35 11 34 20Q33 11 25 10Q33 9 34 0"/></svg></h1>
+  <p>Unemployed Digital Companion</p>
+</section>
+<nav aria-label="Camera">
+  <button id="plus" aria-label="Zoom in"><i data-lucide="plus"></i></button>
+  <button id="reset" aria-label="Reset view"><i data-lucide="scan"></i></button>
+  <button id="minus" aria-label="Zoom out"><i data-lucide="minus"></i></button>
+</nav>
+<footer>
+  <div id="heard"></div>
+  <div id="reply" aria-live="polite">Namaste! Main Meera hoon. Aapka naam kya hai?</div>
+  <form>
+    <button type="button" id="voice" aria-label="Mute voice"><i data-lucide="volume-2"></i></button>
+    <input type="text" id="message" required maxlength="450" placeholder="Try “hello” or “my name is…”" aria-label="Message Meera" autocomplete="off">
+    <button type="button" id="mic" aria-label="Turn hands-free on"><i data-lucide="mic"></i></button>
+    <button id="send" aria-label="Send"><i data-lucide="arrow-up"></i></button>
+  </form>
+  <div id="actions"><button id="hands" onclick="document.getElementById('mic').click()">Hands-free off</button><button id="muteMic" hidden>Mute mic</button><button id="stopTalk" hidden>Stop</button></div>
+  <small id="notice" role="status"></small>
+</footer>
+<div id="loading" role="alert">Preparing Meera…</div>
+</body></html>

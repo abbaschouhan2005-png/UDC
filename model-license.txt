@@ -1,0 +1,4 @@
+Meera.glb is a texture-optimized derivative of the CC0 MakeHuman MPFB sample from TalkingHead.
+Source https://github.com/met4citizen/TalkingHead/blob/main/avatars/mpfb.glb
+Attribution and license declaration https://github.com/met4citizen/TalkingHead#the-indexhtml-test-app
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
